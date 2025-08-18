@@ -8,10 +8,8 @@ Delivers standardized annotations and masks.
 
 ## Documentation Pages
   
-- [Frame-Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction)
-- [Annotation-Tools] para areas, linhas objetos  ** nao sei se falo de todas por pontos na mesma pagina ou divido ca fora nao parece ser necessário complicar**
-- [Traffic-Signs]
-
+- [Frame-Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction) Tool used to extract different frames from video recordings.
+- [Annotation-Tools]
 - [Data Treatment]  daqui pra baixo......  💀
 **** porque isto aparece qual a importancia ?****
 - [Data-Formats](Data-Formats) – TuSimple lane JSONL, multi-class polygon JSONL, sign crops, CARLA masks
