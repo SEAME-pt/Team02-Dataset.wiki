@@ -35,7 +35,7 @@ Delivers standardized annotations and masks.
   - Manual fast ROI selection.
   - Class assignment and output file stored.  
  
-- **Synthetic Capture (Carla/object_annotations.py)**  💀
+- **Synthetic Capture (Carla/object_annotations.py)**
   - Automated CARLA pipeline for paired RGB + semantic masks.  
   - Ego + traffic spawning, autopilot, randomization.  
   - Synchronous tick mode for frame alignment.  
