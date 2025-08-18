@@ -15,39 +15,47 @@ This repo is a submodule of the perception tooling stack.
 - [Synthetic-Capture](Synthetic-Capture) – CARLA automation workflow & parameters  
 - [Frame-Extraction](Frame-Extraction) – Similarity filtering logic & best practices  
 - [Traffic-Signs](Traffic-Signs) – Class taxonomy & crop metadata schema  
-- [Roadmap](Roadmap) – Planned enhancements (COCO export, auto-suggested crops, unified CLI)  
 
 ---
 
 ## Technical Highlights
 
-- Modalities:  
-  - Real frames extracted from camera video  
-  - Manual lane centerlines (TuSimple JSONL)  
-  - Manual polygons for road, cars, signs, and lights  
-  - Cropped traffic sign/light exemplars  
-  - Synthetic RGB + semantic masks from CARLA  
+- **Frame Extraction (SEAME/extract_frames.py)**  
+  - SSIM-based similarity filtering with `similarity_threshold`.  
+  - Configurable `skip_frames` for temporal downsampling.  
+  - Outputs sequentially named `.jpg` frames.  
 
-- Core Scripts:  
-  - `SEAME/extract_frames.py` – SSIM-based frame filtering  
-  - `SEAME/lane_annotations.py` – Ordered-point lane annotation  
-  - `SEAME/obstacle_anotations.py` – Multi-class polygon tool  
-  - `SEAME/signals_cutter.py` – ROI cropper & class organizer  
-  - `Carla/object_annotations.py` – Automated RGB + semantic capture  
-  - `Carla/lane_annotations.py` – Manual lane labeling on CARLA frames  
-  - `SEAMELaneDataset.py` / `SEAMERoadDataset.py` – PyTorch loaders  
+- **Lane Annotation (SEAME/lane_annotations.py, Carla/lane_annotations.py)**  
+  - Interactive lane polyline tool → TuSimple JSONL format.  
+  - 50 fixed vertical samples (`h_samples`).  
+  - JSONL incremental saving and re-edit support.  
 
-- File Formats:  
-  - JSONL (lanes, polygons)  
-  - Semantic masks (CARLA, class IDs)  
-  - Sign crops in class-folder hierarchy with metadata  
+- **Polygon Annotation (SEAME/obstacle_anotations.py)**  
+  - Multi-class labeling: `drivable_area, car, sign, lights`.  
+  - Polygon overlay rendering with JSONL export.  
+  - Incremental editing per frame.  
 
-- Augmentation:  
-  - Lanes: external augmentation module (`src.augmentation.LaneDetectionAugmentation`)  
-  - Road segmentation: Albumentations (resize, flip, scale, rotate, brightness/contrast, normalize)  
+- **Traffic Sign Cropping (SEAME/signals_cutter.py)**  
+  - Manual ROI crops with numeric class assignment.  
+  - Organized into `SEAMEsignals/<class>/...`.  
+  - Metadata JSON with source frame + coordinates.  
 
-- Class Maps (Segmentation):  
-  - `0 background, 1 drivable_area, 2 car, 3 lights, 4 sign`  
+- **Synthetic Capture (Carla/object_annotations.py)**  
+  - Automated CARLA pipeline for paired RGB + semantic masks.  
+  - Ego + traffic spawning, autopilot, randomization.  
+  - Synchronous tick mode for frame alignment.  
+  - Outputs into `obj_dataset/images/` and `obj_dataset/masks/`.  
+
+- **Dataset Loaders**  
+  - `SEAMELaneDataset.py` – Binary lane mask synthesis, PyTorch compatible.  
+  - `SEAMERoadDataset.py` – Multi-class segmentation masks via Albumentations transforms.  
+  - Both support augmentation, resizing, normalization, and tensor output.  
+
+- **Common Features**  
+  - Unified TuSimple lane format across real and synthetic.  
+  - Shared segmentation taxonomy (`0 background, 1 drivable_area, 2 car, 3 lights, 4 sign`).  
+  - JSONL design for incremental append/edit.  
+  - Augmentation hooks: Albumentations (road segmentation) + external lane augmentation.  
 
 ---
 
@@ -67,9 +75,15 @@ Dataset
 │   ├── signals_cutter.py          # Traffic sign crop & classification tool
 │   ├── SEAMELaneDataset.py        # PyTorch Dataset for lane detection
 │   ├── SEAMERoadDataset.py        # PyTorch Dataset for multi-class segmentation
-│   ├── lane_annotations.json      # (Generated) Lane JSONL file (TuSimple style)
-│   ├── obstacle_annotations.json  # (Generated) Polygon JSONL file (multi-class)
+│   ├── lane_annotations.json      # (Generated) Lane JSONL file
+│   ├── obstacle_annotations.json  # (Generated) Polygon JSONL file
 │   ├── frames/                    # Extracted frames
-│   └── SEAMEsignals/              # Cropped traffic sign dataset (class folders)
+│   └── SEAMEsignals/              # Cropped traffic sign dataset
 │
 └── README.md
+```
+
+---
+
+Check this link for more information:
+
