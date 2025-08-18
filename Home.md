@@ -12,13 +12,15 @@ Delivers standardized annotations and masks.
 - [Annotation-Tools]() - Annotation generation for lanes, areas, obstacles.
 - [Traffic-Signs]() - Annotation generation for traffic signs and lights.
 
-<--
+ <--
+
 - [Data Treatment]  daqui pra baixo......  💀
 **** porque isto aparece qual a importancia ?****
 - [Data-Formats](Data-Formats) – TuSimple lane JSONL, multi-class polygon JSONL, sign crops, CARLA masks
 - [Dataset-Loaders](Dataset-Loaders) – PyTorch loader APIs, tensor shapes, augmentations  
 - [Synthetic-Capture] Deixar com o Jorge ?
--->
+
+  -->
 
 ---
 
