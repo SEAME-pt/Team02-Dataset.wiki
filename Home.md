@@ -8,22 +8,26 @@ Delivers standardized annotations and masks.
 
 ## Documentation Pages
   
-- [Frame-Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction) Tool used to extract different frames from video recordings.
-- [Annotation-Tools]
+- [Frame-Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction) - Tool used to extract different frames from video recordings.
+- [Annotation-Tools]() - Annotation generation for lanes, areas, obstacles.
+- [Traffic-Signs]() - Annotation generation for traffic signs and lights.
+
+<--
 - [Data Treatment]  daqui pra baixo......  💀
 **** porque isto aparece qual a importancia ?****
 - [Data-Formats](Data-Formats) – TuSimple lane JSONL, multi-class polygon JSONL, sign crops, CARLA masks
 - [Dataset-Loaders](Dataset-Loaders) – PyTorch loader APIs, tensor shapes, augmentations  
 - [Synthetic-Capture] Deixar com o Jorge ?
+-->
 
 ---
 
 ## Technical Highlights
 
 - **Frame Extraction (SEAME/extract_frames.py)**
-  - Frame similarity filtering via `similarity_threshold`  
-  - Configurable frame skipping  
-  - Outputs images with configurable sequential IDs  
+  - Frame similarity filtering. 
+  - Configurable frame skipping.
+  - Outputs images with configurable sequential IDs. 
 
 - **Lane Annotation (SEAME/lane_annotations.py, Carla/lane_annotations.py)**  
   - Interactive lane annotation polyline tool, JSONL format.  
