@@ -1,6 +1,6 @@
 **Data Format**
 
-The data generated data has followed standards that allow it to be used and amplified using some processes allowing greater availability and variation across the data that is feed to ou Machine Learning pipelines.
+Thegenerated data follows standards that allow it to be used and augmented using some down the line processes allowing greater availability and variation to feed and better train ou ML models.
 
 ## Main topics:
 
