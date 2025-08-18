@@ -11,10 +11,7 @@ Delivers standardized annotations and masks.
 - [Frame-Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction) - **Frame extraction overview**
 - [Annotation-Tools](https://github.com/SEAME-pt/Team02-Dataset/wiki/Annotation%E2%80%90Tools) - **Annotation generation**
 - [Traffic-Signs](https://github.com/SEAME-pt/Team02-Dataset/wiki/Traffic%E2%80%90Signs) - **Traffic signs and lights, cropping and an notations**.
-
- <--
-
-- [Data Treatment]  daqui pra baixo......  💀
+- [Data Treatment]() - **Preciso de ajuda aqui**
 
 ---
 
@@ -31,7 +28,7 @@ Delivers standardized annotations and masks.
   - JSONL incremental saving and re-edit support. 
 
 - **Obstacle & Object Annotation (SEAME/obstacle_anotations.py)** 
-  - Labeling / Annotation of multiple image zones.   
+  - Labeling and Annotation of multiple zones.   
   - Multi-class Support: `drivable_area, car, sign, lights`.  
   - Polygon overlay rendering with JSONL export.  
   - Incremental editing per frame.  
