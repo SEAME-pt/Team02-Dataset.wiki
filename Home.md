@@ -8,19 +8,13 @@ Delivers standardized annotations and masks.
 
 ## Documentation Pages
   
-- [Frame-Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction) - Tool used to extract different frames from video recordings.
-- [Annotation-Tools](https://github.com/SEAME-pt/Team02-Dataset/wiki/Annotation%E2%80%90Tools) - Annotation generation for lanes, areas, obstacles.
-- [Traffic-Signs]() - Annotation generation for traffic signs and lights.
+- [Frame-Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction) - **Frame extraction overview**
+- [Annotation-Tools](https://github.com/SEAME-pt/Team02-Dataset/wiki/Annotation%E2%80%90Tools) - **Annotation generation**
+- [Traffic-Signs](https://github.com/SEAME-pt/Team02-Dataset/wiki/Traffic%E2%80%90Signs) - **Traffic signs and lights, cropping and an notations**.
 
  <--
 
 - [Data Treatment]  daqui pra baixo......  💀
-**** porque isto aparece qual a importancia ?****
-- [Data-Formats](Data-Formats) – TuSimple lane JSONL, multi-class polygon JSONL, sign crops, CARLA masks
-- [Dataset-Loaders](Dataset-Loaders) – PyTorch loader APIs, tensor shapes, augmentations  
-- [Synthetic-Capture] Deixar com o Jorge ?
-
-  -->
 
 ---
 
