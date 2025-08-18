@@ -17,6 +17,34 @@ Delivers standardized annotations and masks.
 
 ## Technical Highlights
 
+# Apagar este abaixo(Technical Highlights):
+
+- Data Sources:
+  - SEAME: Recorded lab driving video → filtered frames.
+  - CARLA: Automated simulator capture (RGB + semantic masks).
+- Frame Extraction from videos
+- Frame Reduction:
+  - SSIM-based similarity filtering + configurable temporal skipping.
+- Annotation Tooling:
+  - Lane centerline polylines.
+  - Multi-class polygons: drivable_area, car, sign, lights.
+  - Traffic sign / light ROI cropping with per-class folder structure + metadata.
+- Standardized Outputs:
+  - JSONL lane annotations.
+  - JSONL polygon annotations.
+  - Semantic masks.
+  - Sign/light crops + crop_metadata.json.
+- Dataset Loaders:
+  - `SEAMELaneDataset.py`: Rasterizes lane polylines to binary mask tensors.
+  - `SEAMERoadDataset.py`: Rasterizes polygons to multi-class mask
+- Augmentation:
+  - Albumentations pipeline for segmentation; external augmentation hook for lanes.
+- Re-edit Support:
+  - JSONL retains original clicked coordinates for iterative refinement.
+- Separation of Concerns:
+  - No training/inference logic—pure data curation and standardized access layer.
+
+# Ou Apagar este abaixo (Technical Highlights):
 
 - **Frame Extraction from videos**
   - Frame similarity filtering. 
