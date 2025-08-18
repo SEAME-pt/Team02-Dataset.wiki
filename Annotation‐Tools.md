@@ -2,9 +2,6 @@
 **Annotations Pipeline**
 
 End‑to‑end manual annotation tooling for creating lanes, drivable area / object polygons, traffic signs/lights crops across real (SEAME) and synthetic (CARLA) data.
-
----
-**Quick Summary**
 - Lane Annotation with poly lines.
 - Polygon Annotation (drivable area, cars, lights, signs and unknown).
 - Traffic Sign / Light Cropping and classification dataset.
@@ -16,13 +13,9 @@ ___
 - Lanes(CARLA): `python Carla/lane_annotations.py`
 - Polygons objects/obstacles: `python SEAME/obstacle_anotations.py`
 - Traffic Signs/Lights: `python SEAME/signals_cutter.py`
-- Frames already generated in previous steps.
 
 ---
-
 # Lane Annotation Tool
-
-**Tool:** `SEAME/lane_annotations.py` (same logic: `Carla/lane_annotations.py`)  
 **Purpose:** Capture lane centerlines as polylines and store them in jsonl format.
 
 ## Process
@@ -34,20 +27,20 @@ ___
 - JSONL record is appended (or rewritten) for each frame ensuring re-edit:
 - On reopen, script loads existing JSONL and allows modifications.
 
-## Output
+**Output**
 - `lane_annotations.json`.
 - Persistent editing: re-running on same folder updates existing entry.
 
-## Key Features
+**Key Features**
 - Consistent vertical sampling ensures uniform tensor masks later.
 - Original raw clicks retained for better future re-fitting or modeling.
 - Works identically for real (SEAME) and synthetic (CARLA) imagery.
 
-## Usage
-1. Ensure `frames/` populated.
-2. Run script in repo root (adjust relative paths if needed).
-3. Annotate each frame; skip unlabeled frames if desired (they simply won’t appear in JSONL).
-4. Re-run any time to adjust lanes.
+**Usage**
+- Ensure `frames/` populated.
+- Run script in repo root (adjust relative paths if needed).
+- Annotate each frame; skip unlabeled frames if desired (they simply won’t appear in JSONL).
+- Re-run any time to adjust lanes.
 
 ---
 
