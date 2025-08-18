@@ -13,7 +13,7 @@ ___
 - Polygons objects/obstacles: `python SEAME/obstacle_anotations.py`
 
 ---
-# Lane Annotation Tool
+# Lane Annotations
 **Purpose:** Capture lane centerlines as polylines and store them in jsonl format.
 
 ## Process
@@ -42,7 +42,7 @@ ___
 
 ---
 
-# Obstacle & Drivable Area Polygon Annotation
+# Obstacle/Drivable Area Annotation
 **Purpose:** Draw multi-class polygons (semantic regions / instances) over frames for segmentation tasks.
 
 ## Process
