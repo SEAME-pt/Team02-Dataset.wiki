@@ -1,12 +1,12 @@
 # Dataset Tooling Module (SEAME & CARLA)
 
-The Dataset Tooling module provides the end‑to‑end pipeline for creating both real-world (SEAME) and synthetic (CARLA) perception datasets used across Team02 projects.
-It includes frame extraction, lane & drivable area annotation, obstacle/sign/light polygon labeling, traffic sign cropping & classification, synthetic RGB + semantic capture, and PyTorch dataset loaders.
-This repository is a submodule (data preparation layer) intended to feed higher-level perception & training stacks.
 
+This repository represents our data preparation layer intended to feed and improve higher-level perception & training.
+Provides the end‑to‑end pipeline for creating both real-world (SEAME LAB) and synthetic (CARLA) perception datasets.
+Includes 
 ---
 
-## Documentation Pages (Proposed Wiki Structure)
+## Documentation Pages
 
 Create the following wiki pages (or map to existing ones):
 
@@ -110,48 +110,29 @@ Create the following wiki pages (or map to existing ones):
 
 ---
 
-## Extensibility Hooks
 
-- Add COCO export: build converter from polygon JSONL -> COCO `annotations` with per-category IDs.
-- Integrate active learning: sample uncertain frames for re-annotation.
-- Auto-suggest lane polylines with initial Hough transform candidate lines.
-- Traffic sign detector bootstrapping: propose crop boxes before manual class assignment.
-- Config-driven CLI wrapper to unify scripts under a single entry point.
+```
+Dataset
+├── Carla
+│   ├── lane_annotations.py        # Manual lane annotation on CARLA-rendered PNG frames
+│   ├── object_annotations.py      # Automated CARLA capture (RGB + semantic masks)
+│   └── requirements.txt
+│
+├── SEAME
+│   ├── extract_frames.py          # Extract unique frames from raw video(s)
+│   ├── lane_annotations.py        # Lane annotation (TuSimple JSONL)
+│   ├── obstacle_anotations.py     # Polygon annotation (drivable_area, car, sign, lights)
+│   ├── signals_cutter.py          # Traffic sign crop & classification tool
+│   ├── SEAMELaneDataset.py        # PyTorch Dataset for lane detection
+│   ├── SEAMERoadDataset.py        # PyTorch Dataset for multi-class segmentation
+│   ├── lane_annotations.json      # (Generated) Lane JSONL file (TuSimple style)
+│   ├── obstacle_annotations.json  # (Generated) Polygon JSONL file (multi-class)
+│   ├── frames/                    # Extracted frames
+│   └── SEAMEsignals/              # Cropped traffic sign dataset (class folders)
+│
+└── README.md
 
----
+```
 
-## Quality & Data Hygiene Suggestions
--
-- Version raw videos & annotation JSONL via git LFS if large.
-- Keep a CHANGELOG for schema changes (add new polygon class -> bump version field in JSON objects).
-- Periodically run a validator script (not yet included) to ensure all `raw_file` references exist.
-- Maintain class balance metrics (counts per sign class) to guide additional data collection.
-- For reproducible splits, generate a deterministic train/val list file from sorted frame names.
--
-+---
-+
-+## Open Questions / TODO Placeholders
-+| Topic | Notes |
-+|-------|-------|
-+| Augmentation modularization | Factor out hard-coded transforms into YAML config |
-+| Sign class expansion | Add speed 30/60/100 etc. as needed |
-+| Lighting/domain adaptation | Consider style transfer or color jitter ranges tuning |
-+| Mask taxonomy alignment | Map CARLA IDs -> unified segmentation classes automatically |
-+
-+---
-+
-+## Reference Snippets
-+Lane loader shape expectations:
-+```
-+image: FloatTensor [3,H,W] (normalized)
-+mask:  FloatTensor [1,H,W] (0/1 lanes)
-+```
-+Segmentation loader:
-+```
-+image: FloatTensor [3,H,W]
-+mask:  LongTensor  [H,W]  (class ids)
-+```
-+
-+---
-+
-+For detailed usage & command examples, see the main `README.md` and individual wiki pages.
+
+For detailed usage & command examples see ::::::TO BE DEFINED!:::::
