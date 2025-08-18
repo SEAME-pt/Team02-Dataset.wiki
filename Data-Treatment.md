@@ -1,13 +1,14 @@
-# What to put here?
+# Data Format
 
-___
+The data generated data has followed standards that allow it to be used and amplified using some processes allowing greater availability and variation across the data that is feed to ou Machine Learning pipelines.
 
+## Main topics:
 
-# should these be in the dataset homepage?
-- [Data-Formats]() – TuSimple lane JSONL, multi-class polygon JSONL, sign crops, CARLA masks
+   **which of these should be at the wiki Home and which are not real?**
+
+- [Data-Formats]() – TuSimple lane JSONL, multi-class polygon JSONL, sign crops, CARLA masks.
 - [Dataset-Loaders]() – PyTorch loader APIs, tensor shapes, augmentations  
-- [Synthetic-Capture] Deixar com o Jorge para colocar na pagina principal da wiki do dataset ??
-
+- [Synthetic-Capture]() Carla virtual driving video recording.
 ___
 
 - **Synthetic Capture (Carla/object_annotations.py)**  
