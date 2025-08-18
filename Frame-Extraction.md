@@ -26,7 +26,7 @@
 
 ---
 
-## Usage
+# Usage
 
 - Confirm the name of the input file to match your target.
 - Confirm name and frame numeration to fit your standards.
