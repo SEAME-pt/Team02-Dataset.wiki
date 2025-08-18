@@ -1,20 +1,20 @@
-# Dataset Tooling Module (SEAME & CARLA)
+# Dataset
 
-The Dataset module provides the data preparation layer for perception research.  
-It integrates real-world collection (SEAME Lab) and synthetic generation (CARLA) into a unified pipeline, supporting annotation, dataset formatting, and PyTorch loaders for training.  
-This repo is a submodule of the perception tooling stack.  
+Data preparation layer for perception research.
+End‑to‑end dataset tooling for real (SEAME) and synthetic (CARLA) sources, filters video frames, enables manual lane, drivable area/object and traffic sign/light annotation, generates CARLA RGB plus semantic masks, and standardizes outputs (JSONL, masks, class‑organized crops) for downstream perception model training.
+Delivers standardized annotations and masks.
 
 ---
 
 ## Documentation Pages
-
+  
 - [Overview](../README.md) – High-level purpose & quick starts  
-- [Annotation-Tools](Annotation-Tools) – Lane, polygon, and signals cutter UX & controls  
+- [Annotation-Tools]
 - [Data-Formats](Data-Formats) – TuSimple lane JSONL, multi-class polygon JSONL, sign crops, CARLA masks  
 - [Dataset-Loaders](Dataset-Loaders) – PyTorch loader APIs, tensor shapes, augmentations  
-- [Synthetic-Capture](Synthetic-Capture) – CARLA automation workflow & parameters  
-- [Frame-Extraction](Frame-Extraction) – Similarity filtering logic & best practices  
-- [Traffic-Signs](Traffic-Signs) – Class taxonomy & crop metadata schema  
+- [Synthetic-Capture]
+- [Frame-Extraction]
+- [Traffic-Signs]
 
 ---
 
@@ -61,7 +61,7 @@ This repo is a submodule of the perception tooling stack.
 
 ---
 
-## Repo File Structure Organizartion
+## Repo Structure
 
 ```bash
 Dataset
@@ -72,8 +72,8 @@ Dataset
 │
 ├── SEAME                          # Tools for Laboratory Data treatment.
 │   ├── extract_frames.py          # Frame extractor from drive recordings.
-│   ├── lane_annotations.py        # Lane annotation (TuSimple JSONL)
-│   ├── obstacle_anotations.py     # Annotation Tool- drivable_area, car, sign, lights
+│   ├── lane_annotations.py        # Lane annotation (JSONL format)
+│   ├── obstacle_anotations.py     # Annotation Tool ofr Objects and Obstacles
 │   ├── signals_cutter.py          # Frame cropping and classification
 │   ├── SEAMELaneDataset.py        # PyTorch Dataset for lane detection
 │   ├── SEAMERoadDataset.py        # PyTorch Dataset for multi-class segmentation
