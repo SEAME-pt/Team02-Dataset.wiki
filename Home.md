@@ -9,7 +9,7 @@ Delivers standardized annotations and masks.
 ## Documentation Pages
   
 - [Frame-Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction) - Tool used to extract different frames from video recordings.
-- [Annotation-Tools]() - Annotation generation for lanes, areas, obstacles.
+- [Annotation-Tools](https://github.com/SEAME-pt/Team02-Dataset/wiki/Annotation%E2%80%90Tools) - Annotation generation for lanes, areas, obstacles.
 - [Traffic-Signs]() - Annotation generation for traffic signs and lights.
 
  <--
