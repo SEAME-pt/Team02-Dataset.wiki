@@ -33,7 +33,7 @@
 - Run the script in the folder or from other local depending on the use of relative or direct paths.
 
 ---
-**Requirements**
+### Requirements
 - Recommended virtual env.
 - python>=3.7
 - opencv-python>=4.5
