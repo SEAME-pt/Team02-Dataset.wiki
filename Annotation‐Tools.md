@@ -34,8 +34,7 @@ ___
 - Ensure images are in `SEAME/frames/`.
 - Run the script, click lane points, finalize, move to next frame.
 - Re-run anytime to adjust existing lane polylines.
-- [Keyboard Controls](https://github.com/SEAME-pt/Team02-Dataset/wiki/Usage-Controls)) More information here.
-
+- More information here: [Keyboard Controls](https://github.com/SEAME-pt/Team02-Dataset/wiki/Usage-Controls)
 ---
 
 # Obstacle / Drivable Area Annotation
@@ -61,7 +60,7 @@ ___
 - Typically label drivable_area first, then cars / signs / lights.
 - Keep vertex count minimal while preserving shape.
 - Reopen to refine.
-- [Keyboard Controls](https://github.com/SEAME-pt/Team02-Dataset/wiki/Usage-Controls)) More information here.
+- More information here: [Keyboard Controls](https://github.com/SEAME-pt/Team02-Dataset/wiki/Usage-Controls)
 
 ---
 **Integration With Dataset Loaders**
