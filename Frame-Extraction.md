@@ -3,11 +3,8 @@
 **Purpose:** Reduce redundancy in raw video by saving only frames that are visually distinct enough, making annotation more efficient.
 
 ---
-**Input**:  
-- Video file (e.g., `assets/video.mp4`) recorded in lab or driving sessions.  
-
----
-**Process**:  
+### Process:
+- **Input**: Video file (e.g., `assets/video.mp4`) recorded in lab or driving sessions.  
 - Uses OpenCV to open and read frame-by-frame.  
 - Convert frames to grayscale for efficient comparison.  
 - Always save the first frame as a baseline.  
@@ -22,13 +19,13 @@
 - Report on number of frames processed, number saved, and achieved compression ratio.
   
 ---
-**Key Features**:  
+## Key Features:  
 - Adjustable `similarity_threshold` (higher = fewer frames, more strict).  
 - Adjustable `skip_frames` to downsample temporally and quantitatively.  
 - Creates consistent file naming for downstream annotation tools.   
 
 ---
-**Usage**
+### Usage:
 - Confirm the name of the input file to match your target.
 - Confirm name and frame numeration to fit your standards.
 - Set the parameters to your needs.
