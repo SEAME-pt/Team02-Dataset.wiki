@@ -1,5 +1,5 @@
 
-**Tool: `SEAME/extract_frames.py` ** 
+**Tool:** `SEAME/extract_frames.py` 
 **Purpose:** Reduce redundancy in raw video by saving only frames that are visually distinct enough, making annotation more efficient.
 
 ---
@@ -15,6 +15,7 @@
 - Optionally skip frames in between using *skip_frames* for efficiency reduce total frame output in longer videos.  
 - Output frames are sequentially named.  
 
+
 **Output**:  
 - A reduced set of image frames stored in the output folder (configurable).  
 - Report on number of frames processed, number saved, and achieved compression ratio.  
@@ -26,7 +27,7 @@
 
 ---
 
-# Usage
+**Usage**
 
 - Confirm the name of the input file to match your target.
 - Confirm name and frame numeration to fit your standards.
@@ -34,9 +35,10 @@
 - confirm or change frames output folder.
 - Run the script in the folder or from other local depending on the use of relative or direct paths.
 
-**Requirements**
-Recommend creating virtual env for the dependencies.
+---
 
+**Requirements**
+- Recommended virtual env.
 - python>=3.7
 - opencv-python>=4.5
 - numpy>=1.19
