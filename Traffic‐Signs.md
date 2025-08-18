@@ -2,6 +2,7 @@ ___
 
 # Traffic Signs and Traffic Lights
 
+**Summary**:
 This tool allows a fast paced creation of multiple images from objects of interest, the user selected ROI is saved to the correct location and with the desired class tag to ease the downstream process of machine learning training.
 
 ___
