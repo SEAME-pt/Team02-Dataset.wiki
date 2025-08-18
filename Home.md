@@ -17,7 +17,8 @@ Delivers standardized annotations and masks.
 
 ## Technical Highlights
 
-- **Frame Extraction (SEAME/extract_frames.py)**
+
+- **Frame Extraction from videos**
   - Frame similarity filtering. 
   - Configurable frame skipping.
   - Outputs images with configurable sequential IDs. 
@@ -25,16 +26,15 @@ Delivers standardized annotations and masks.
 - **Lane Annotations**  
   - Interactive lane annotation polyline tool, JSONL format.
 
-- **Obstacle & Object Annotation** 
+- **Obstacle & Object Annotation tools** 
   - Labeling and Annotation of multiple zones.   
   - Multi-class Support: `drivable_area, car, sign, lights`.  
   - Polygon overlay rendering with JSONL export.  
-  - Incremental editing per frame.  
 
 - **Cropping Tool for Traffic Signs**  
   - Manual fast ROI selection.
   - Class assignment and output file stored.  
- 
+
 - **Synthetic Capture (Carla/object_annotations.py)**
   - Automated CARLA pipeline for paired RGB + semantic masks.  
   - Ego + traffic spawning, autopilot, randomization.  
