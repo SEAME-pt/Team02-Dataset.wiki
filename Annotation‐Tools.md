@@ -4,7 +4,6 @@
 End‑to‑end manual annotation tooling for creating lanes, drivable area / object polygons, traffic signs/lights crops across real (SEAME) and synthetic (CARLA) data.
 - Lane Annotation with poly lines.
 - Polygon Annotation (drivable area, cars, lights, signs and unknown).
-- Traffic Sign / Light Cropping and classification dataset.
 - Option to Reopen and edit any stage (JSONL & metadata, incremental and overwrite-safe).
 
 ___
@@ -12,7 +11,6 @@ ___
 - Lanes: `python SEAME/lane_annotations.py`
 - Lanes(CARLA): `python Carla/lane_annotations.py`
 - Polygons objects/obstacles: `python SEAME/obstacle_anotations.py`
-- Traffic Signs/Lights: `python SEAME/signals_cutter.py`
 
 ---
 # Lane Annotation Tool
@@ -45,8 +43,6 @@ ___
 ---
 
 # Obstacle & Drivable Area Polygon Annotation
-
-**Tool:** `SEAME/obstacle_anotations.py`  
 **Purpose:** Draw multi-class polygons (semantic regions / instances) over frames for segmentation tasks.
 
 ## Process
@@ -59,17 +55,17 @@ ___
 - Upon saving or moving to next frame, JSONL line is created/updated:
 - Each class represented once with an array of polygons (0..N polygons).
 
-## Output
+**Output**
 - `obstacle_annotations.json` (JSONL).
 - Each frame’s semantic structure (multi-class polygons).
 - Ready for rasterization (mask generation) by `SEAMERoadDataset.py`.
 
-## Key Features
+**Key Features**
 - Multi-class support in one pass per frame.
 - Incremental editing (existing polygons loaded when revisiting).
 - Separate from lane tool to reduce cognitive load.
 
-## Usage
+**Usage**
 - Confirm frames exist.
 - Run script; annotate drivable area first (broad region), then objects/obstacles.
 - Keep polygons simple (fewer points) unless high precision required.
