@@ -30,22 +30,20 @@
 | (optional) `zfill` | Zero padding width | 6 |
 
 ---
-# Usage
+## Usage
 - Manually change parameters and paths.
-- Run the program in the folder depending on the use of relative or absolute paths.
-
-**Checklist:**
 - Verify video path.
 - Choose output folder.
+- Run the program in the folder depending on the use of relative or absolute paths.
 - Tune `similarity_threshold` (higher = fewer frames).
-- Adjust `skip_frames` for long videos.
+- Adjust `skip_frames` for long or slower movement videos.
 
 ```bash
 python SEAME/extract_frames.py
 ```
 
 ---
-##Requirements
+**Requirements**
 - Python >= 3.7
 - opencv-python >= 4.5
 - numpy >= 1.19
