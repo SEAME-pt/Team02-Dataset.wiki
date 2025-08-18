@@ -4,9 +4,7 @@
 End‑to‑end manual annotation tooling for creating lanes, drivable area / object polygons, traffic signs/lights crops across real (SEAME) and synthetic (CARLA) data.
 
 ---
-
 # Overview
-
 - Frames already generated in previous steps.
 - Lane Annotation with poly lines.
 - Polygon Annotation (drivable area, cars, lights, signs and unknown).
@@ -76,22 +74,9 @@ End‑to‑end manual annotation tooling for creating lanes, drivable area / obj
 - Run script; annotate drivable area first (broad region), then objects/obstacles.
 - Keep polygons simple (fewer points) unless high precision required.
 - Reopen to refine boundaries as needed.
----
-
-# 4. Synthetic (CARLA) Lane Annotation (Optional)
-
-**Tool:** `Carla/lane_annotations.py`  
-**Purpose:** Same as real lane tool, applied on synthetic frames to align formats (domain adaptation / mixed training).
-
-### Differences
-- Source frames often already uniformly spaced and visually clean.
-- Use identical process & JSONL schema for domain unification.
 
 ---
-
-# 5. Integration With Dataset Loaders
-
-(Consumption—not manual annotation—but shows why formats matter.)
+# Integration With Dataset Loaders
 
 - `SEAMELaneDataset.py`:
   - Reads lane JSONL, reconstructs sampled X coordinates vs `h_samples`, rasterizes to binary mask.
@@ -100,8 +85,7 @@ End‑to‑end manual annotation tooling for creating lanes, drivable area / obj
 - Sign crops:
   - Used separately (classification dataset) or future integration (not currently auto-loaded here).
 
---
-
+---
 ## Quick Summary
 
 - Lanes: `python SEAME/lane_annotations.py`
