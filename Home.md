@@ -20,38 +20,40 @@ This repo is a submodule of the perception tooling stack.
 
 ## Technical Highlights
 
-- **Frame Extraction (SEAME/extract_frames.py)**  
-  - SSIM-based similarity filtering with `similarity_threshold`.  
-  - Configurable `skip_frames` for temporal downsampling.  
-  - Outputs sequentially named `.jpg` frames.  
+- **Frame Extraction (SEAME/extract_frames.py)**
+  - Frame similarity filtering via `similarity_threshold`  
+  - Configurable frame skipping  
+  - Outputs images with configurable sequential IDs  
 
 - **Lane Annotation (SEAME/lane_annotations.py, Carla/lane_annotations.py)**  
-  - Interactive lane polyline tool → TuSimple JSONL format.  
+  - Interactive lane annotation polyline tool, JSONL format.  
   - 50 fixed vertical samples (`h_samples`).  
-  - JSONL incremental saving and re-edit support.  
+  - JSONL incremental saving and re-edit support. 
 
-- **Polygon Annotation (SEAME/obstacle_anotations.py)**  
-  - Multi-class labeling: `drivable_area, car, sign, lights`.  
+- **Obstacle & Object Annotation (SEAME/obstacle_anotations.py)** 
+  - Labeling / Annotation of multiple image zones.   
+  - Multi-class Support: `drivable_area, car, sign, lights`.  
   - Polygon overlay rendering with JSONL export.  
   - Incremental editing per frame.  
 
-- **Traffic Sign Cropping (SEAME/signals_cutter.py)**  
-  - Manual ROI crops with numeric class assignment.  
-  - Organized into `SEAMEsignals/<class>/...`.  
-  - Metadata JSON with source frame + coordinates.  
+- **Frame Cropping Tool (SEAME/signals_cutter.py)**  
+  - Manual fast ROI crops.
+  - Numeric class assignment, output file stored.  
+  - Organazided at `SEAMEsignals/<class>/...`.  
+  - Metadata JSON with source frame + coordinates. 
 
-- **Synthetic Capture (Carla/object_annotations.py)**  
+- **Synthetic Capture (Carla/object_annotations.py)**  💀
   - Automated CARLA pipeline for paired RGB + semantic masks.  
   - Ego + traffic spawning, autopilot, randomization.  
   - Synchronous tick mode for frame alignment.  
   - Outputs into `obj_dataset/images/` and `obj_dataset/masks/`.  
 
-- **Dataset Loaders**  
+- **Dataset Loaders**  💀
   - `SEAMELaneDataset.py` – Binary lane mask synthesis, PyTorch compatible.  
   - `SEAMERoadDataset.py` – Multi-class segmentation masks via Albumentations transforms.  
   - Both support augmentation, resizing, normalization, and tensor output.  
 
-- **Common Features**  
+- **Common Features**   💀
   - Unified TuSimple lane format across real and synthetic.  
   - Shared segmentation taxonomy (`0 background, 1 drivable_area, 2 car, 3 lights, 4 sign`).  
   - JSONL design for incremental append/edit.  
@@ -59,31 +61,31 @@ This repo is a submodule of the perception tooling stack.
 
 ---
 
-## Repo Structure (summary)
+## Repo File Structure Organizartion
 
 ```bash
 Dataset
-├── Carla
-│   ├── lane_annotations.py        # Manual lane annotation on CARLA-rendered PNG frames
-│   ├── object_annotations.py      # Automated CARLA capture (RGB + semantic masks)
-│   └── requirements.txt
+├── Carla                          # Tools Specific for CARLA
+│   ├── lane_annotations.py        # lane annotation for CARLA rendered images.
+│   ├── object_annotations.py      # Automated capture script for RGB images + semantic masks.
+│   └── requirements.txt           
 │
-├── SEAME
-│   ├── extract_frames.py          # Extract unique frames from raw video(s)
+├── SEAME                          # Tools for Laboratory Data treatment.
+│   ├── extract_frames.py          # Frame extractor from drive recordings.
 │   ├── lane_annotations.py        # Lane annotation (TuSimple JSONL)
-│   ├── obstacle_anotations.py     # Polygon annotation (drivable_area, car, sign, lights)
-│   ├── signals_cutter.py          # Traffic sign crop & classification tool
+│   ├── obstacle_anotations.py     # Annotation Tool- drivable_area, car, sign, lights
+│   ├── signals_cutter.py          # Frame cropping and classification
 │   ├── SEAMELaneDataset.py        # PyTorch Dataset for lane detection
 │   ├── SEAMERoadDataset.py        # PyTorch Dataset for multi-class segmentation
-│   ├── lane_annotations.json      # (Generated) Lane JSONL file
-│   ├── obstacle_annotations.json  # (Generated) Polygon JSONL file
-│   ├── frames/                    # Extracted frames
-│   └── SEAMEsignals/              # Cropped traffic sign dataset
+│   ├── lane_annotations.json      # Lane annotations (saved)
+│   ├── obstacle_annotations.json  # Objects/ obstacles annotations (saved
+│   ├── frames/                    # Frames and images storage
+│   ├── assets/                    # temporary driving recordes storage
+│   └── SEAMEsignals/              # Cropped and classified images dataset
 │
 └── README.md
 ```
 
 ---
 
-Check this link for more information:
-
+For detailed usage and workflows, see the linked wiki pages.
