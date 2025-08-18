@@ -80,4 +80,4 @@ Dataset
 
 ---
 
-For detailed usage and workflows, see the linked wiki pages.
+For detailed usage and workflows, see the linked wiki pages in this [section](https://github.com/SEAME-pt/Team02-Dataset/wiki#documentation-pages).
