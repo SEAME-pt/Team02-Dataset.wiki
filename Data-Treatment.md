@@ -1,21 +1,12 @@
-**Data Format**
+**Data Formating**
 
 Thegenerated data follows standards that allow it to be used and augmented using some down the line processes allowing greater availability and variation to feed and better train ou ML models.
 
-## Main topics:
+## Not mentioning in the homepage that maybe should:
 
-   **which of these should be at the wiki Home and which are not real?**
-
-- [Data-Formats]() – TuSimple lane JSONL, multi-class polygon JSONL, sign crops, CARLA masks.
-- [Dataset-Loaders]() – PyTorch loader APIs, tensor shapes, augmentations  
-- [Synthetic-Capture]() Carla virtual driving video recording.
+- Data formatting for future use and integration with other parts – TuSimple lane JSONL, multi-class polygon JSONL, sign crops, CARLA masks.
+- Dataset-Loaders things need explanations???? – PyTorch loader APIs, tensor shapes, augmentations  
 ___
-
-- **Synthetic Capture (Carla/object_annotations.py)**  
-  - Automated CARLA pipeline for paired RGB + semantic masks.  
-  - Ego + traffic spawning, autopilot, randomization.  
-  - Synchronous tick mode for frame alignment.  
-  - Outputs into `obj_dataset/images/` and `obj_dataset/masks/`.  
 
 - **Dataset Loaders**  
   - `SEAMELaneDataset.py` – Binary lane mask synthesis, PyTorch compatible.  
