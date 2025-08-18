@@ -2,11 +2,12 @@ ___
 
 # Traffic Signs and Traffic Lights
 
-This tool allows a fast paced creation of multiple images from objects of interest, the user selected ROI is saved to the correct location and with the desired class tag.
+This tool allows a fast paced creation of multiple images from objects of interest, the user selected ROI is saved to the correct location and with the desired class tag to ease the downstream process of machine learning training.
 
-**Tool:** `SEAME/signals_cutter.py`  
-**Purpose:** Create a classification dataset of isolated traffic signs and lights from annotated frames via manual region-of-interest cropping.
 ___
+
+**Purpose:** Create a classification dataset of isolated traffic signs and lights from annotated frames via manual region-of-interest cropping.
+
 **Tool:** `SEAME/signals_cutter.py` 
 
 ### Process
