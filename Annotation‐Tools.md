@@ -13,12 +13,12 @@ End‑to‑end manual annotation tooling for creating lanes, drivable area / obj
 
 ---
 
-## Lane Annotation Tool
+# Lane Annotation Tool
 
 **Tool:** `SEAME/lane_annotations.py` (same logic: `Carla/lane_annotations.py`)  
 **Purpose:** Capture lane centerlines as polylines and store them in jsonl format.
 
-### Process
+## Process
 - Input: Directory of frame images .
 - Displays each frame in an OpenCV window.
 - User clicks sequential points along a lane.
@@ -27,16 +27,16 @@ End‑to‑end manual annotation tooling for creating lanes, drivable area / obj
 - JSONL record is appended (or rewritten) for each frame ensuring re-edit:
 - On reopen, script loads existing JSONL and allows modifications.
 
-### Output
+## Output
 - `lane_annotations.json`.
 - Persistent editing: re-running on same folder updates existing entry.
 
-### Key Features
+## Key Features
 - Consistent vertical sampling ensures uniform tensor masks later.
 - Original raw clicks retained for better future re-fitting or modeling.
 - Works identically for real (SEAME) and synthetic (CARLA) imagery.
 
-### Usage
+## Usage
 1. Ensure `frames/` populated.
 2. Run script in repo root (adjust relative paths if needed).
 3. Annotate each frame; skip unlabeled frames if desired (they simply won’t appear in JSONL).
@@ -44,12 +44,12 @@ End‑to‑end manual annotation tooling for creating lanes, drivable area / obj
 
 ---
 
-## Obstacle & Drivable Area Polygon Annotation
+# Obstacle & Drivable Area Polygon Annotation
 
 **Tool:** `SEAME/obstacle_anotations.py`  
 **Purpose:** Draw multi-class polygons (semantic regions / instances) over frames for segmentation tasks.
 
-### Process
+## Process
 - Input: `frames/` images + existing `obstacle_annotations.json` (optional).
 - Opens each frame in an OpenCV window.
 - User draws polygon.
@@ -59,25 +59,24 @@ End‑to‑end manual annotation tooling for creating lanes, drivable area / obj
 - Upon saving or moving to next frame, JSONL line is created/updated:
 - Each class represented once with an array of polygons (0..N polygons).
 
-### Output
+## Output
 - `obstacle_annotations.json` (JSONL).
 - Each frame’s semantic structure (multi-class polygons).
 - Ready for rasterization (mask generation) by `SEAMERoadDataset.py`.
 
-### Key Features
+## Key Features
 - Multi-class support in one pass per frame.
 - Incremental editing (existing polygons loaded when revisiting).
 - Separate from lane tool to reduce cognitive load.
 
-### Usage
+## Usage
 - Confirm frames exist.
 - Run script; annotate drivable area first (broad region), then objects/obstacles.
 - Keep polygons simple (fewer points) unless high precision required.
 - Reopen to refine boundaries as needed.
 
 ---
-# Integration With Dataset Loaders
-
+**Integration With Dataset Loaders**
 - `SEAMELaneDataset.py`:
   - Reads lane JSONL, reconstructs sampled X coordinates vs `h_samples`, rasterizes to binary mask.
 - `SEAMERoadDataset.py`:
@@ -86,7 +85,7 @@ End‑to‑end manual annotation tooling for creating lanes, drivable area / obj
   - Used separately (classification dataset) or future integration (not currently auto-loaded here).
 
 ---
-## Quick Summary
+### Quick Summary
 
 - Lanes: `python SEAME/lane_annotations.py`
 - Lanes(CARLA): `python Carla/lane_annotations.py`
