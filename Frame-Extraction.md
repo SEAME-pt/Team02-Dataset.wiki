@@ -44,7 +44,9 @@ python SEAME/extract_frames.py
 
 ---
 **Requirements**
-- Python >= 3.7
-- opencv-python >= 4.5
-- numpy >= 1.19
-- scikit-image >= 0.18
+```
+Python >= 3.7
+opencv-python >= 4.5
+numpy >= 1.19
+scikit-image >= 0.18
+```
