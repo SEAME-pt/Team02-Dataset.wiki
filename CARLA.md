@@ -20,7 +20,7 @@ ___
 python object_annotations.py
 ```
 
-**The tool will:**
+**Tool Functionality:**
 1. Connect to the CARLA server (must be started separately)
 2. Spawn an ego vehicle (and optionally traffic) with RGB + semantic cameras
 3. Enable autopilot for varied scenes
