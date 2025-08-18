@@ -34,4 +34,6 @@ ___
 2. Run tool and create balanced samples.
 3. Periodically review `crop_metadata.json` for duplicates or mislabels.
 4. Edit the code to add or remove classes.
-5. A fast visual check of each class should be made to ensure no misslabeled elements.
+5. A fast visual check of each class should be made to ensure no miss labeled elements.
+
+**For a more detailed explanation on the keyboard controls click ->** [Controls](https://github.com/SEAME-pt/Team02-Dataset/wiki/Usage-Controls)
