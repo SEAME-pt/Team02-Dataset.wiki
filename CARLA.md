@@ -4,7 +4,7 @@
 Automated tool that connects to the Carla simulator to capture RGB images and semantic segmentation masks for object detection and segmentation tasks.
 
 ___
-## Features:
+## Features
 
 - Direct integration with Carla simulator
 - Automatic capture of RGB images with corresponding semantic segmentation masks
@@ -14,7 +14,7 @@ ___
 - No manual annotation required - uses Carla's built-in segmentation
 
 ___
-## Usage:
+## Usage
 
 ```bash
 python object_annotations.py
