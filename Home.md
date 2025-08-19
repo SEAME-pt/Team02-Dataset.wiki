@@ -1,7 +1,6 @@
 # Dataset
 
-Data preparation layer for perception research.  
-End‑to‑end tooling for real (SEAME) and synthetic (CARLA) sources: frame filtering, manual lane + drivable area / object / sign / light annotation, traffic sign & light cropping, synthetic RGB + semantic mask capture, and standardized outputs (JSONL, masks, class‑organized crops) for downstream model training.
+End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allow the creation and maintenance of well defined datasets for the Downstream Neural Network training on our models.
 
 ---
 
