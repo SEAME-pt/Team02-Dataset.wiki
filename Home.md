@@ -13,6 +13,19 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 ---
 
 ## Technical Highlights
+
+**Resume table, followed by Technical highlights**
+
+| Tool | Purpose |
+|------|---------|
+| `SEAME/extract_frames.py` | Extract and save distinct frames from videos |
+| `SEAME/lane_annotations.py` | Create polyline annotations for multiple lanes|
+| `SEAME/obstacle_anotations.py` | Create drivable areas and objects polygons annotations |
+| `SEAME/signals_cutter.py` | ROI crop + class annotation |
+| `Carla/lane_annotations.py` | Create annotations for lanes |
+| `Carla/object_annotations.py -c 5` | RGB + semantic masks data extraction |
+
+**Technical highlights**
 - Frame extraction with SSIM similarity filtering + optional frame skipping
 - Lane annotation (raw polylines → TuSimple‑styled )
 - Polygon annotation: drivable_area, car, sign, lights (multi‑polygons per class)
@@ -22,18 +35,6 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 - PyTorch loaders: lane (binary mask) & road (multi-class mask)
 - Unified class IDs: 0 background, 1 drivable_area, 2 car, 3 lights, 4 sign ...
 - Incremental JSONL editing
-
----
-
-**Tools**
-| Tool | Purpose |
-|------|---------|
-| `SEAME/extract_frames.py` | Save distinct frames from video |
-| `SEAME/lane_annotations.py` | Draw polyline annotations |
-| `SEAME/obstacle_anotations.py` | Draw drivable/objects polygons |
-| `SEAME/signals_cutter.py` | ROI crop + class folders |
-| `Carla/lane_annotations.py` | Same as SEAME lanes |
-| `Carla/object_annotations.py -c 5` | RGB + semantic masks |
 
 ---
 
@@ -63,4 +64,4 @@ Dataset
 
 ---
 
-For detailed workflows use the wiki links.
+For more details see the [Documentation Pages]() section.
