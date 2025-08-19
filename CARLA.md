@@ -1,7 +1,6 @@
 **Object Annotation Tool** (`object_annotations.py`)
 
-Automated synthetic capture script that connects to a running CARLA simulator to record paired RGB images and ground‑truth semantic segmentation masks (no manual labeling). Produces data for semantic segmentation; object detection use would require an additional box/instance derivation step.
-
+Automated synthetic capture script that connects to a running CARLA simulator to record paired RGB images and ground‑truth semantic segmentation masks (no manual labeling). Produces data for semantic segmentation.
 ___
 ## Features
 
