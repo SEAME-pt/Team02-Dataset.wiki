@@ -22,7 +22,7 @@ ___
 | `SEAME/obstacle_anotations.py` | Create drivable areas and objects polygons annotations |
 | `SEAME/signals_cutter.py` | ROI crop + class annotation |
 | `Carla/lane_annotations.py` | Create annotations for lanes |
-| `Carla/object_annotations.py -c 5` | RGB + semantic masks data extraction |
+| `Carla/object_annotations.py` | RGB + semantic masks data extraction |
 
 ___
 
