@@ -14,7 +14,8 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 
 ## Technical Highlights
 
-**Resume table, followed by Technical highlights**
+**Resume table**
+___
 
 | Tool | Purpose |
 |------|---------|
