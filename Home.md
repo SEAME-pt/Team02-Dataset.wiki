@@ -13,9 +13,9 @@ Wiki Links containing all the tools detailed information:
 - [Traffic Signs](https://github.com/SEAME-pt/Team02-Dataset/wiki/Traffic%E2%80%90Signs) – Cropping & metadata
 ___
 
-## Tools Resume
+## Tools Table
 
-| Tool | Purpose |
+| Script | Purpose |
 |------|---------|
 | `SEAME/extract_frames.py` | Extract and save distinct frames from videos |
 | `SEAME/lane_annotations.py` | Create polyline annotations for multiple lanes|
@@ -23,6 +23,8 @@ ___
 | `SEAME/signals_cutter.py` | ROI crop + class annotation |
 | `Carla/lane_annotations.py` | Create annotations for lanes |
 | `Carla/object_annotations.py -c 5` | RGB + semantic masks data extraction |
+
+___
 
 ## Technical Highlights
 
