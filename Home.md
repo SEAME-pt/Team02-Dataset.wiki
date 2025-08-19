@@ -8,9 +8,9 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 
 Wiki Links containing all the tools detailed information:
 - [CARLA Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/CARLA) – Simulator capture & setup
-- [Frame Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction) – Video → distinct frames
-- [Annotation Tools](https://github.com/SEAME-pt/Team02-Dataset/wiki/Annotation%E2%80%90Tools) – Lanes & polygons
-- [Traffic Signs](https://github.com/SEAME-pt/Team02-Dataset/wiki/Traffic%E2%80%90Signs) – Cropping & metadata
+- [Frame Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction) – From Video → to distinct frames (extraction)
+- [Annotation Tools](https://github.com/SEAME-pt/Team02-Dataset/wiki/Annotation%E2%80%90Tools) – Lanes, polygons, areas , objects annotations.
+- [Traffic Signs](https://github.com/SEAME-pt/Team02-Dataset/wiki/Traffic%E2%80%90Signs) – Cropping and annotation for traffic signs
 ___
 
 ## Tools Table
