@@ -36,6 +36,7 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 - Unified class IDs: 0 background, 1 drivable_area, 2 car, 3 lights, 4 sign ...
 - Incremental JSONL editing
 
+Tool specific information in the links ar [Documentation Pages](https://github.com/SEAME-pt/Team02-Dataset/wiki#documentation-pages) section.
 ---
 
 ## Repo Structure
@@ -64,4 +65,4 @@ Dataset
 
 ---
 
-For more details see the [Documentation Pages]() section.
+For more detail see the [Documentation Pages](https://github.com/SEAME-pt/Team02-Dataset/wiki#documentation-pages) wiki pages.
