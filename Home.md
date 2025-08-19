@@ -26,14 +26,14 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 ---
 
 **Tools**
-| Script | Command Example | Purpose |
-|--------|-----------------|---------|
-| Frame Extraction | `python SEAME/extract_frames.py` | Save distinct frames |
-| Lane Annotation (SEAME) | `python SEAME/lane_annotations.py` | Click lane polylines |
-| Polygon Annotation (SEAME) | `python SEAME/obstacle_anotations.py` | Draw drivable/objects polygons |
-| Sign/Light Cropper | `python SEAME/signals_cutter.py` | ROI crop + class folders |
-| Lane Annotation (CARLA frames) | `python Carla/lane_annotations.py` | Same as SEAME lanes |
-| Synthetic Capture (CARLA) | `python Carla/object_annotations.py -c 5` | RGB + semantic masks |
+| Tool | Purpose |
+|------|---------|
+| `SEAME/extract_frames.py` | Save distinct frames from video |
+| `SEAME/lane_annotations.py` | Draw polyline annotations |
+| `SEAME/obstacle_anotations.py` | Draw drivable/objects polygons |
+| `SEAME/signals_cutter.py` | ROI crop + class folders |
+| `Carla/lane_annotations.py` | Same as SEAME lanes |
+| `Carla/object_annotations.py -c 5` | RGB + semantic masks |
 
 ---
 
