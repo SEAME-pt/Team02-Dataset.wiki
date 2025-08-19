@@ -5,6 +5,7 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 ---
 
 ## Documentation Pages
+
 - [CARLA Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/CARLA) – Simulator capture & setup
 - [Frame Extraction](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction) – Video → distinct frames
 - [Annotation Tools](https://github.com/SEAME-pt/Team02-Dataset/wiki/Annotation%E2%80%90Tools) – Lanes & polygons
@@ -12,9 +13,8 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 
 ---
 
-## Technical Highlights
+**Resumed tool table:**
 
-**Resume table:**
 | Tool | Purpose |
 |------|---------|
 | `SEAME/extract_frames.py` | Extract and save distinct frames from videos |
@@ -24,7 +24,10 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 | `Carla/lane_annotations.py` | Create annotations for lanes |
 | `Carla/object_annotations.py -c 5` | RGB + semantic masks data extraction |
 
-**Technical highlights**
+___
+
+## Technical Highlights
+
 - Frame extraction with SSIM similarity filtering + optional frame skipping
 - Lane annotation (raw polylines → TuSimple‑styled )
 - Polygon annotation: drivable_area, car, sign, lights (multi‑polygons per class)
@@ -34,7 +37,6 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 - PyTorch loaders: lane (binary mask) & road (multi-class mask)
 - Unified class IDs: 0 background, 1 drivable_area, 2 car, 3 lights, 4 sign ...
 - Incremental JSONL editing
-- Tool specific information in the links ar [Documentation Pages](https://github.com/SEAME-pt/Team02-Dataset/wiki#documentation-pages) section.
 
 ---
 
@@ -64,4 +66,4 @@ Dataset
 
 ---
 
-For more detail see the [Documentation Pages](https://github.com/SEAME-pt/Team02-Dataset/wiki#documentation-pages) wiki pages.
+For more details [Documentation Pages](https://github.com/SEAME-pt/Team02-Dataset/wiki#documentation-pages) wiki pages.
