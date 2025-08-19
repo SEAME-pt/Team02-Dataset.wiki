@@ -36,7 +36,7 @@ pip install -r requirements.txt
 ```
 
 **Requirements:**
-- CARLA simulator (e.g. 0.9.13) running (`CarlaUE4.sh` / executable)
+- CARLA simulator (e.g. 0.9.15) running (`CarlaUE4.sh` / executable)
 - CARLA Python API (egg/wheel on PYTHONPATH)
 - pygame (display / event loop)
 - opencv-python, numpy (image handling)
