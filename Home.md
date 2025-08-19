@@ -14,14 +14,26 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 
 ## Technical Highlights
 - Frame extraction with SSIM similarity filtering + optional frame skipping
-- Lane annotation (raw polylines → TuSimple‑style sampled later in loaders)
+- Lane annotation (raw polylines → TuSimple‑styled )
 - Polygon annotation: drivable_area, car, sign, lights (multi‑polygons per class)
 - Sign/light ROI crop tool with class‑folder output + metadata JSON
 - Synthetic CARLA capture: paired RGB + semantic ID masks
 - Standard outputs: lane JSONL, polygon JSONL, semantic masks, crop folders
 - PyTorch loaders: lane (binary mask) & road (multi-class mask)
-- Unified class IDs: 0 background, 1 drivable_area, 2 car, 3 lights, 4 sign
-- Incremental JSONL editing (reopen & update per frame)
+- Unified class IDs: 0 background, 1 drivable_area, 2 car, 3 lights, 4 sign ...
+- Incremental JSONL editing
+
+---
+
+**Tools**
+| Script | Command Example | Purpose |
+|--------|-----------------|---------|
+| Frame Extraction | `python SEAME/extract_frames.py` | Save distinct frames |
+| Lane Annotation (SEAME) | `python SEAME/lane_annotations.py` | Click lane polylines |
+| Polygon Annotation (SEAME) | `python SEAME/obstacle_anotations.py` | Draw drivable/objects polygons |
+| Sign/Light Cropper | `python SEAME/signals_cutter.py` | ROI crop + class folders |
+| Lane Annotation (CARLA frames) | `python Carla/lane_annotations.py` | Same as SEAME lanes |
+| Synthetic Capture (CARLA) | `python Carla/object_annotations.py -c 5` | RGB + semantic masks |
 
 ---
 
@@ -50,16 +62,5 @@ Dataset
 ```
 
 ---
-
-### Core Scripts Resume 
-| Script | Command Example | Purpose |
-|--------|-----------------|---------|
-| Frame Extraction | `python SEAME/extract_frames.py` | Save distinct frames |
-| Lane Annotation (SEAME) | `python SEAME/lane_annotations.py` | Click lane polylines |
-| Polygon Annotation (SEAME) | `python SEAME/obstacle_anotations.py` | Draw drivable/objects polygons |
-| Sign/Light Cropper | `python SEAME/signals_cutter.py` | ROI crop + class folders |
-| Lane Annotation (CARLA frames) | `python Carla/lane_annotations.py` | Same as SEAME lanes |
-| Synthetic Capture (CARLA) | `python Carla/object_annotations.py -c 5` | RGB + semantic masks |
-
 
 For detailed workflows use the wiki links.
