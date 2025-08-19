@@ -14,9 +14,7 @@ End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allo
 
 ## Technical Highlights
 
-**Resume table**
-___
-
+**Resume table:**
 | Tool | Purpose |
 |------|---------|
 | `SEAME/extract_frames.py` | Extract and save distinct frames from videos |
