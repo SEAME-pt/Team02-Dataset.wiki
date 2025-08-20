@@ -65,6 +65,4 @@ Dataset
 │
 └── README.md
 ```
-
----
-> For more details see [Documentation Pages](https://github.com/SEAME-pt/Team02-Dataset/wiki#documentation-pages) wiki pages.
+> For more details see [Documentation Pages](https://github.com/SEAME-pt/Team02-Dataset/wiki#documentation-pages).
