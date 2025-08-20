@@ -38,7 +38,7 @@ ___
 - Unified class IDs: 0 background, 1 drivable_area, 2 car, 3 lights, 4 sign ...
 - Incremental JSONL editing
 
->Instructions at **[Documentation Pages](https://github.com/SEAME-pt/Team02-Dataset/wiki#documentation-pages)**
+>Instructions **[Documentation Pages](https://github.com/SEAME-pt/Team02-Dataset/wiki#documentation-pages)**
 
 ---
 
@@ -65,4 +65,3 @@ Dataset
 │
 └── README.md
 ```
-> For more details see [Documentation Pages](https://github.com/SEAME-pt/Team02-Dataset/wiki#documentation-pages).
