@@ -1,1 +1,4 @@
-Notes links or resources can be put here and will be available at every page of that repo wiki.
+
+**Project Developed by Team02 @ [SEA:ME](https://seame.space) Portugal** - 2024 Cohort
+
+A master-level curriculum empowering developers with practical, peer-driven expertise in embedded systems, autonomous driving, and mobility ecosystems.
