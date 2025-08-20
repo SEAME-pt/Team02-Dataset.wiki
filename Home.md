@@ -1,8 +1,7 @@
-# Dataset
+**Dataset**
 
 End‑to‑end tooling for real (SEAME) and synthetic (CARLA) data sources, allow the creation and maintenance of well defined datasets for the Downstream Neural Network training on our models.
 
----
 
 ## Documentation Pages
 
@@ -11,7 +10,7 @@ Wiki Links containing all the tools detailed information:
 - [**Frame Extraction**](https://github.com/SEAME-pt/Team02-Dataset/wiki/Frame-Extraction) – From Video to distinct frames (extraction)
 - [**Annotation Tools**](https://github.com/SEAME-pt/Team02-Dataset/wiki/Annotation%E2%80%90Tools) – Lanes, polygons, areas , objects annotations.
 - [**Traffic Signs**](https://github.com/SEAME-pt/Team02-Dataset/wiki/Traffic%E2%80%90Signs) – Cropping and annotation for traffic signs
-___
+
 
 ## Tools Table
 
@@ -24,7 +23,7 @@ ___
 | `Carla/lane_annotations.py` | Create annotations for lanes |
 | `Carla/object_annotations.py` | RGB + semantic masks data extraction |
 
-___
+
 
 ## Technical Highlights
 
